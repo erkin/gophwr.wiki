@@ -6,7 +6,8 @@ Please let me know if I'm missing something.
 + Gopher protocol, predating SSL and its ilk by many years, has no way to indicate whether a link is over TLS or not.
   + A separate URL scheme (such as `sgopher`, `gophers` or `gopher+tls`) is mostly irrelevant, as selectors don't denote a URL scheme within the address field.
   + It doesn't help that there's no agreed-on port for gopher over TLS.
-+ Older clients that don't support TLS should be able to keep navigating the gopherverse without breakage.
++ We don't want to break the existing standard. Older clients that don't support TLS should be able to keep navigating the gopherverse without breakage.
++ Preferably, everyone should follow the same standard, so that any encrypted gopherhole can be accessed with any modern client.
 
 ## Approaches
 ### All or nothing

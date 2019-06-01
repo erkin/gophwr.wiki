@@ -1,4 +1,4 @@
-* Official types
+** Official types
 [[https://tools.ietf.org/html/rfc1436][RFC 1436]] specifies 14 selector types:
 
 *** Text files
@@ -26,7 +26,7 @@ None of these are implemented in gophwr.
 + =7= :: Index search
 + =+= :: Redundant/duplicate ("as above")
 
-* Semi-official types
+** Semi-official types
 [[https://github.com/jgoerzen/pygopherd/blob/master/doc/standards/Gopher+.txt#L820][Gopher+ spec]] further defines generic multimedia entities in hopes that their specific types would be determined by their =+VIEWS:= fields.
 
 *** Binary files
@@ -34,7 +34,7 @@ None of these are implemented in gophwr.
 + =;= :: Generic video
 + =<= :: Generic audio
 
-* Unofficial types
+** Unofficial types
 Although RFC explicitly reserves =[0-9A-Za-z]=, there are additional informal selector types. Some outdated selectors are overridden by more commonplace file types.
 
 For instance, these types are served by [[https://github.com/gophernicus/gophernicus/blob/master/README.Gophermap#L41][Gophernicus]]:

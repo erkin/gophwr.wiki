@@ -1,0 +1,68 @@
+* Official types
+[[https://tools.ietf.org/html/rfc1436][RFC 1436]] specifies 14 selector types:
+
+*** Text files
++ 0 :: Text
++ 4 :: Mac HQX \dagger
++ 6 :: Unix uuencoded \dagger
+
+\dagger: Commonly treated like binary despite being text. Might or might not contain a stray =.=.
+
+*** Binary files
++ 5 :: DOS archive
++ 9 :: Generic binary
++ I :: Generic image
++ g :: GIF
+
+*** Connection links
+None of these are implemented in gophwr.
++ 2 :: CSO phonebook
++ 8 :: Telnet session
++ T :: TN3270 telnet session
+
+*** Special
++ 1 :: Directory
++ 3 :: Error message
++ 7 :: Index-search
++ + :: Redundant/duplicate ("as above")
+
+* Unofficial types
+Although RFC explicitly reserves =[0-9A-Za-z]=, there are additional informal selector types. Some outdated selectors are overridden by more commonplace file types.
+
+** Common unofficial types
+For instance, these types are served by [[https://github.com/gophernicus/gophernicus/blob/master/README.Gophermap#L41][Gophernicus]]:
+
+*** Text files
++ M :: MIME, such as mailbox
++ h :: HTML
+
+*** Binary files
++ 5 :: Archive, such as zip and tar
++ c :: Calendar
++ d :: Document, such as PostScript and PDF
++ s :: Audio
++ ; :: Video
+
+*** Connection links
++ h :: WWW link if the selector path begins with =URL:=, although used for other protocols as well, such as FTP
+
+*** Special
++ i :: Info text (similar to =3=)
+
+** Other unofficial types
+Some of these are very common, others are rare and unrecognised by most clients:
+
+*** Text files
++ m :: Mailbox
++ p :: Markup text
++ w :: Wiki
++ x :: XML
+
+*** Binary files
++ 2 :: Database
++ P :: PDF (usually =d=)
++ e :: Event (similar to =c=)
++ p :: PNG (usually =I=)
+
+*** Special
++ 7 :: CGI query (very common)

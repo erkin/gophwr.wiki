@@ -6,7 +6,7 @@
 + 4 :: Mac HQX \dagger
 + 6 :: Unix uuencoded \dagger
 
-\dagger: Commonly treated like binary despite being text. Might or might not contain a stray =.=.
+\dagger: Commonly treated like binary despite being text. Might or might not contain a stray =.= at the end.
 
 *** Binary files
 + 5 :: DOS archive

@@ -3,16 +3,16 @@
 
 *** Text files
 + 0 :: Text
-+ 4 :: Mac HQX \dagger
++ 4 :: Mac binhex \dagger
 + 6 :: Unix uuencoded \dagger
 
 \dagger: Commonly treated like binary despite being text. Might or might not contain a stray =.= at the end.
 
 *** Binary files
-+ 5 :: DOS archive
++ 5 :: DOS binary or archive
 + 9 :: Generic binary
 + I :: Generic image
-+ g :: GIF
++ g :: GIF image
 
 *** Connection links
 None of these are implemented in gophwr.
@@ -23,8 +23,16 @@ None of these are implemented in gophwr.
 *** Special
 + 1 :: Directory
 + 3 :: Error message
-+ 7 :: Index-search
++ 7 :: Index search
 + + :: Redundant/duplicate ("as above")
+
+* Semi-official types
+[[https://github.com/jgoerzen/pygopherd/blob/master/doc/standards/Gopher+.txt#L820][Gopher+ spec]] further defines generic multimedia types in hopes that their specific type would be determined by their =+VIEWS:= fields.
+
+*** Binary files
++ : :: Generic bitmap image
++ ; :: Generic video
++ < :: Generic audio
 
 * Unofficial types
 Although RFC explicitly reserves =[0-9A-Za-z]=, there are additional informal selector types. Some outdated selectors are overridden by more commonplace file types.
@@ -40,11 +48,10 @@ For instance, these types are served by [[https://github.com/gophernicus/gophern
 + 5 :: Archive, such as zip and tar
 + c :: Calendar
 + d :: Document, such as PostScript and PDF
-+ s :: Audio
-+ ; :: Video
++ s :: Generic audio
 
 *** Connection links
-+ h :: WWW link if the selector path begins with =URL:=, although used for other protocols as well, such as FTP
++ h :: WWW address if the selector path begins with =URL:=, although used for other protocols as well, such as FTP
 
 *** Special
 + i :: Info text (similar to =3=)
@@ -53,6 +60,7 @@ For instance, these types are served by [[https://github.com/gophernicus/gophern
 Some of these are very common, others are rare and unrecognised by most clients:
 
 *** Text files
++ H :: Compact HTML
 + m :: Mailbox (usually =M=)
 + p :: Markup text
 + w :: Wiki
@@ -62,7 +70,8 @@ Some of these are very common, others are rare and unrecognised by most clients:
 + 2 :: Database
 + P :: PDF (usually =d=)
 + e :: Event (similar to =c=)
-+ p :: PNG (usually =I=)
++ p :: PNG image (usually =I=)
 
 *** Special
 + 7 :: CGI query (very common)
++ w ::: WWW address

@@ -61,17 +61,17 @@ Some of these are very common, others are rare and unrecognised by most clients:
 
 *** Text files
 + H :: Compact HTML
-+ m :: Mailbox (usually =M=)
++ m :: Mailbox
 + p :: Markup text
 + w :: Wiki
 + x :: XML
 
 *** Binary files
 + 2 :: Database
-+ P :: PDF (usually =d=)
++ P :: PDF
 + e :: Event (similar to =c=)
-+ p :: PNG image (usually =I=)
++ p :: PNG image
 
 *** Special
-+ 7 :: CGI query (very common)
-+ w ::: WWW address
++ 7 :: CGI query
++ w :: WWW address

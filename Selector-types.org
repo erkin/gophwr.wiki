@@ -53,7 +53,7 @@ For instance, these types are served by [[https://github.com/gophernicus/gophern
 Some of these are very common, others are rare and unrecognised by most clients:
 
 *** Text files
-+ m :: Mailbox
++ m :: Mailbox (usually =M=)
 + p :: Markup text
 + w :: Wiki
 + x :: XML

@@ -41,11 +41,11 @@ For instance, these types are served by [[https://github.com/gophernicus/gophern
 
 *** Text files
 + =M= :: MIME, such as mailbox
++ =c= :: Calendar
 + =h= :: HTML
 
 *** Binary files
 + =5= :: Archive, such as zip and tar
-+ =c= :: Calendar
 + =d= :: Document, such as PostScript and PDF
 + =s= :: Generic audio
 
@@ -60,6 +60,7 @@ Some of these are very common, others are rare and unrecognised by most clients:
 
 *** Text files
 + =H= :: Compact HTML
++ =e= :: Event (similar to =c=)
 + =m= :: Mailbox
 + =p= :: Markup text
 + =w= :: Wiki
@@ -68,7 +69,6 @@ Some of these are very common, others are rare and unrecognised by most clients:
 *** Binary files
 + =2= :: Database
 + =P= :: PDF
-+ =e= :: Event (similar to =c=)
 + =p= :: PNG image
 
 *** Special

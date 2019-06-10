@@ -1,0 +1,6 @@
++ Put up a bookmarks page on your gopherhole and set that as your homepage.
+  (Or use [[gopher://suika.erkin.party/1/links][mine]]: =gopher.erkin.party/1/links=)
++ Since there's no way to install gophwr right now (there will be one once it matures enough), you can just put a shell script containing ~racket $PATH_TO_REPO/gophwr/src/main.rkt $@~ in your =$PATH=.
++ On GNU/Linux, you can associate gophwr with the =gopher= URL scheme.
+  Make sure gophwr is in =$PATH= (as above), then simply put the [[https://github.com/erkin/gophwr/blob/master/assets/gophwr.desktop][ =gophwr.desktop= ]] file in =$XDG_DATA_HOME/applications=.
+  Try it with ~% xdg-open gopher://bitreich.org~.

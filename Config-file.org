@@ -1,4 +1,4 @@
-[[https://github.com/erkin/gophwr/blob/master/assets/gophwr.rktd][ =gophwr.rktd= ]] overrides existing config values from [[https://github.com/erkin/gophwr/blob/master/src/gopher.rkt][ =config.rkt= ]].
+[[https://github.com/erkin/gophwr/blob/master/assets/gophwr.rktd][ =gophwr.rktd= ]] overrides existing config values from [[https://github.com/erkin/gophwr/blob/master/src/config.rkt][ =config.rkt= ]].
 
 You can omit values you don't care about, and superfluous values will be silently ignored (as well as comments beginning with a semicolon).
 

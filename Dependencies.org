@@ -1,4 +1,5 @@
-=net-lib= is used only for =send-url= (for =h= selectors) and can also be effortlessly removed. Besides that, it's just =gui-lib=.
+*** Racket packages
+=net-lib= is used only for =send-url= (for =h= selectors) and can be effortlessly removed. Besides that, it's just =gui-lib=.
 
 You don't need to deal with dependency packages if you're installing gophwr through raco, as raco takes cares of dependencies for you.
 

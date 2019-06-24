@@ -3,3 +3,5 @@
 + On GNU/Linux, you can associate gophwr with the =gopher= URL scheme.
   Make sure gophwr is in =$PATH= (as above), then simply put the [[https://github.com/erkin/gophwr/blob/master/assets/gophwr.desktop][ =gophwr.desktop= ]] file in =$XDG_DATA_HOME/applications=.
   Try it with ~% xdg-open gopher://bitreich.org~.
++ Saving a directory listing page will save the parsed form of the menu.
+  To see (and save) the raw form, replace the selector field in the URL with =/1/= with =/0/=.

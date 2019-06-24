@@ -1,7 +1,7 @@
 Encryption is, arguably, the most complicated issue in the gopherverse. Everyone wants it, but no one is exactly sure how it should be done. There are various conventions out there for how a server and a client should handle encrypted connections.
 For me, any sort of security model for gopher that isn't based on TLS is out of question. There have been various ideas suggested to take place of TLS but none of them are satisfactory.
 
-Gopher over Tor is probably the only proper encryption model besides just TLS. It enjoys a small-scale popularity in privacy-minded circles with the URL form =gopher://example.onion=. This obviously necessitates having Tor up and running, and having a client that can handle connection over Tor, for instance, with a SOCKS-based implementation.
+Gopher over Tor is probably the only proper security model besides just TLS. It enjoys a small-scale popularity in privacy-minded circles with the URL form =gopher://example.onion=. This obviously necessitates having Tor up and running, and having a client that can handle connection over Tor, for instance, with a SOCKS-based implementation.
 
 This topic has been argued to death on IRC, Fediverse and mailing lists, but I'll try to give a summary of the ideas here.
 

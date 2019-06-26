@@ -23,11 +23,15 @@ In order of popularity:
 *** All or nothing
 A gopherhole is either using TLS or not. This means two separate links must be provided wherever (perhaps via the =+= type), so that the user can opt to use either cleartext or TLS. This also means that two separate ports must be served, à la HTTPS. A server might have a link to a cleartext version of the gopherhole in the root directory. A client can implement a switch to be toggled by the user before connecting and decide to try an unencrypted connection if an encrypted one fails.
 
+gophwr implements this.
+
 *** Transparent TLS
 It is possible to serve both encrypted and unencrypted connections on the same port using dedicated server-side software (such as [[https://github.com/yrutschle/sslh][sslh]] that tries to guess the protocol the client is attempting connect with. Thus, a client can attempt TLS on each gopherhole it connects, and fall back to cleartext if it fails. This has the disadvantage of having the server depend on external software to determine the protocol, but makes client-side implementation easier, and allows TLS-less clients to connect to the same port.
 
 *** 100k convention
 An uncommon informal convention used by certain gopherholes is adding =100000= to the port number of the selector to indicate that it is a TLS-based connection. Since port numbers cannot exceed =65535=, this means attempting to connect with a client that does not implement this convention would fail. A conformant client would recognise the port and subtract =100000= from it before connecting.
+
+gophwr implements this.
 
 ** Theoretical approaches
 
